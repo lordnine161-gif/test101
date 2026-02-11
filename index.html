@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Vibe App</title>
+  <style>
+    body {
+      background: black;
+      color: blue;
+      font-family: Arial;
+      text-align: center;
+      margin-top: 100px;
+    }
+    button {
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #ff0080, #7928ca);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 0 35px rgba(0, 255, 200, 0.9);
+  transition: all 0.3s ease;
+}
+button:hover {  background: linear-gradient(135deg, #ff0080, #7928ca);
+  box-shadow: 0 0 30px rgba(255, 0, 128, 0.8);
+  transform: translateY(-5px);
+}
+button:active {  background: linear-gradient(135deg, #ff0080, #7928ca);
+  box-shadow: 0 0 10px rgba(255, 0, 128, 0.4);
+  transform: translateY(0);
+}
+@keyframes glowPulse {
+  0%   { box-shadow: 0 0 15px rgba(0, 255, 200, 0.4); }
+  50%  { box-shadow: 0 0 35px rgba(0, 255, 200, 1); }
+  100% { box-shadow: 0 0 15px rgba(0, 255, 200, 0.4); }
+}
+
+button {
+  animation: glowPulse 2s infinite;
+}
+  </style>
+</head>
+<body>
+
+  <h1>🔥 Vibe Coding Activated 🔥</h1>
+  <p>This is running on my own laptop.</p>
+
+  <button onclick="changeText()">Click Me</button>
+
+  <script>
+    function changeText() {
+      document.querySelector("p").innerText =
+        "Ok.. now I get it how this works 😎";
+    }
+  </script>
+
+</body>
+</html>
